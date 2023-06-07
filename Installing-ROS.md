@@ -1,3 +1,89 @@
 # How to install ROS onto your computer.  
+
+The Robot Operating System (ROS) is one of the most popular frameworks to program robots. 
+
+Even though most computation can be handled on the board our robots, it's still very useful to set up ROS on your computer for development, testing, and visualization. ROS used to only be available for Linux (at least painlessly), specifically, on Ubuntu. However, thanks to recent developments on [RoboStack](https://robostack.github.io/) it can now run on Windows and Mac too. RoboStack builds an ROS environment on Conda; Other methods including using a VM like Parallel or Docker.
+
+What’s Conda? It’s a Python environment similar to Anaconda but more barebones. It provides fast access to Python/Conda commands without a ton of extra packages pre-installed.
+
+We’ll be using this [Github by RoboStack](https://github.com/RoboStack/ros-noetic) and this [installation guide.](https://robostack.github.io/GettingStarted.html#installation-mamba)
+
+
+
 ## Windows OS  
+
 ## MacOS  
+
+### ROBOSTACK ROS-Noetic on Mac Intel/M1/M2
+
+### Install Mamba/MambaForge
+
+The first step is to download Mamba or an equivalent (MambaForge or MiniMamba). Mamba is the C++ equivalent of Conda (Python). This should be done in your base environment.
+
+**If you do not already have conda installed, follow the Conda-Forge directions.**
+
+Instead, navigate to the _conda-forge_ website, a community project with a more barebones structure: [Conda Forge](https://github.com/conda-forge/miniforge)
+
+Once here, follow the installation instructions at the bottom, using either the `curl` or `wget` commands in your terminal. 
+
+Follow the instruction commands in your terminal. Repeatedly press enter in order to read through the license, before accepting it. It should install the correct form of mambaforge for your specific operating system.
+
+If you already have Conda, then you can download Mamba using the command:
+
+`conda install mamba -c conda-forge`
+
+Note: Even if you have conda already installed, it’s common to face issues with M1/M2 computers. In this case, we suggest you use the MambaForge installer as written above.
+
+
+Great! Now after using either approach, you should be able to use mamba commands. To test this, run `mamba info`.
+
+If you have a command not found error, try running this command:
+
+`export PATH=~/mambaforge/bin:$PATH`
+
+If you have any other errors, try troubleshooting using this link: `https://robostack.github.io/FAQ.html`
+
+
+### Create a Virtual Environment
+
+
+Now that Mamba is installed, navigate to the appropriate directory (the fork of this project). Do not install Robostack in your main folder. 
+
+Then, create a Virtual Environment using mamba:
+
+`mamba create -n ros_env`
+`mamba activate ros_env`
+
+To properly set up the environment, run the following commands:
+
+`# this adds the conda-forge channel to the new created environment configuration 
+conda config --env --add channels conda-forge
+
+# and the robostack channel
+conda config --env --add channels robostack-staging
+
+# remove the defaults channel just in case, this might return an error if it is not in the list which is ok
+conda config --env --remove channels defaults`
+
+### Install ROS
+
+'# Install ros-noetic into the environment (ROS1)
+mamba install ros-noetic-desktop'
+
+Deactivate the environment (mamba deactivate) and then reactivate (mamba activate ros_env)
+
+Install additional compilers/packages:
+
+'mamba install compilers cmake pkg-config make ninja colcon-common-extensions' 
+
+ And you’re done!
+
+Ensure your ROS is set up correctly with the following commands:
+
+'mamba activate ros_env
+roscore'
+
+and
+
+'mamba activate ros_env
+rviz'
