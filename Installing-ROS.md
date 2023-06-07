@@ -20,15 +20,15 @@ We’ll be using this [Github by RoboStack](https://github.com/RoboStack/ros-noe
 
 The first step is to download Mamba or an equivalent (MambaForge or MiniMamba). Mamba is the C++ equivalent of Conda (Python). This should be done in your base environment.
 
-**If you do not already have conda installed, follow the Conda-Forge directions.**
+**If you already have Conda downloaded, skip to the appropriate section. Otherwise, download Conda-Forge instead.**
 
-Instead, navigate to the _conda-forge_ website, a community project with a more barebones structure: [Conda Forge](https://github.com/conda-forge/miniforge)
+Navigate to the _conda-forge_ website, a community project with a more barebones structure: [Conda Forge](https://github.com/conda-forge/miniforge)
 
 Once here, follow the installation instructions at the bottom, using either the `curl` or `wget` commands in your terminal. 
 
 Follow the instruction commands in your terminal. Repeatedly press enter in order to read through the license, before accepting it. It should install the correct form of mambaforge for your specific operating system.
 
-If you already have Conda, then you can download Mamba using the command:
+**If you already have Conda, then you can download Mamba using the command:**
 
 `conda install mamba -c conda-forge`
 
@@ -52,38 +52,44 @@ Now that Mamba is installed, navigate to the appropriate directory (the fork of 
 Then, create a Virtual Environment using mamba:
 
 `mamba create -n ros_env`
+
 `mamba activate ros_env`
 
 To properly set up the environment, run the following commands:
 
-`# this adds the conda-forge channel to the new created environment configuration 
-conda config --env --add channels conda-forge
+`# this adds the conda-forge channel to the new created environment configuration`
 
-# and the robostack channel
-conda config --env --add channels robostack-staging
+`conda config --env --add channels conda-forge`
 
-# remove the defaults channel just in case, this might return an error if it is not in the list which is ok
-conda config --env --remove channels defaults`
+`# and the robostack channel`
+
+`conda config --env --add channels robostack-staging`
+
+`# remove the defaults channel just in case. This might return an error if it is not in the list which is ok`
+
+`conda config --env --remove channels defaults`
 
 ### Install ROS
 
-'# Install ros-noetic into the environment (ROS1)
-mamba install ros-noetic-desktop'
+Now that your environment is set up, install ros-noetic into the environment (ROS1)
 
-Deactivate the environment (mamba deactivate) and then reactivate (mamba activate ros_env)
+`mamba install ros-noetic-desktop`
 
-Install additional compilers/packages:
+Then, deactivate the environment using `mamba deactivate` so that it installs, before reactivating it using `mamba activate ros_env`
 
-'mamba install compilers cmake pkg-config make ninja colcon-common-extensions' 
+Finally, install additional compilers/packages:
 
- And you’re done!
+`mamba install compilers cmake pkg-config make ninja colcon-common-extensions`
 
-Ensure your ROS is set up correctly with the following commands:
 
-'mamba activate ros_env
-roscore'
+And you're done! Ensure your ROS is set up correctly with the following commands:
+
+`mamba activate ros_env`
+
+`roscore`
 
 and
 
-'mamba activate ros_env
-rviz'
+`mamba activate ros_env`
+
+`rviz`
