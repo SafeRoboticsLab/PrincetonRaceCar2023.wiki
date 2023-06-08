@@ -18,7 +18,11 @@ If you already have Conda installed on your base environment, run the following 
 
 `conda install mamba -c conda-forge` 
 
-Otherwise, download the Mambaforge installer for Windows x86_64. Double-click on the .exe file in File Explorer and follow the Installation Wizard until Mambaforge is completely set up. 
+Otherwise, download the Mambaforge installer for Windows x86_64. Double-click on the .exe file in File Explorer and follow the Installation Wizard until Mambaforge is completely set up.  
+
+For a **non-interactive install**, execute the following command on Terminal:  
+
+`start /wait "" Miniforge3-Windows-x86_64.exe /InstallationType=JustMe /RegisterPython=0 /S /D=%UserProfile%\Miniforge3`
 
 ### Installing ROS
 
