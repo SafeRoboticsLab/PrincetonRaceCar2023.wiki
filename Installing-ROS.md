@@ -10,20 +10,6 @@ We’ll be using this [Github by RoboStack](https://github.com/RoboStack/ros-noe
 
 These instructions set up the ROS for both Windows and Mac, and will eventually diverge into their respective operating systems.
 
-## Windows OS
-
-### ROBOSTACK ROS-Noetic on Windows 11
-
-### Installing Conda
-
-### Installing Mamba
-
-### Installing ROS
-
-## MacOS
-
-### ROBOSTACK ROS-Noetic on Mac Intel/M1/M2
-
 ### Install Mamba/MambaForge
 
 The first step is to download Mamba or an equivalent (MambaForge or MiniMamba). Mamba is the C++ equivalent of Conda (Python). This should be done in your base environment.
@@ -50,6 +36,22 @@ If you have a command not found error, try running this command:
 `export PATH=~/mambaforge/bin:$PATH`
 
 If you have any other errors, try troubleshooting using this link: `https://robostack.github.io/FAQ.html`
+
+## Windows OS
+
+### ROBOSTACK ROS-Noetic on Windows 11
+
+### Installing Conda
+
+### Installing Mamba
+
+### Installing ROS
+
+## MacOS
+
+### ROBOSTACK ROS-Noetic on Mac Intel/M1/M2
+
+
 
 
 ### Create a Virtual Environment
