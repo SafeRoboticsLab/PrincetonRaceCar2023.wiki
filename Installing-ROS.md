@@ -12,16 +12,15 @@ These instructions set up the ROS for both Windows and Mac, and will eventually 
 
 ## Windows OS
 
-### ROBOSTACK ROS-Noetic on Windows 11  
+### ROBOSTACK ROS-Noetic on Windows 11
 
-### Installing Conda  
+### Installing Conda
 
-### Installing Mamba  
+### Installing Mamba
 
-### Installing ros  
+### Installing ROS
 
-
-## MacOS  
+## MacOS
 
 ### ROBOSTACK ROS-Noetic on Mac Intel/M1/M2
 
