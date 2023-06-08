@@ -22,7 +22,9 @@ Otherwise, download the Mambaforge installer for Windows x86_64. Double-click on
 
 For a **non-interactive install**, execute the following command on the Command Prompt:  
 
-`start /wait "" Mambaforge-Windows-x86_64.exe /InstallationType=JustMe /RegisterPython=0 /S /D=%UserProfile%\Mambaforge`
+`start /wait "" Mambaforge-Windows-x86_64.exe /InstallationType=JustMe /RegisterPython=0 /S /D=%UserProfile%\Mambaforge`  
+
+* Be sure to change the directory of your Command Prompt to the same location as where the Installer application is.
 
 ### Installing ROS
 
