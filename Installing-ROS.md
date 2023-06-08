@@ -14,9 +14,9 @@ We’ll be using this [Github by RoboStack](https://github.com/RoboStack/ros-noe
 
 ### ROBOSTACK ROS-Noetic on Windows 11  
 
-### Installing mamba  
+### Installing Conda  
 
-
+### Installing Mamba  
 
 ### Installing ros  
 
