@@ -18,7 +18,7 @@ If you already have Conda installed on your base environment, run the following 
 
 `conda install mamba -c conda-forge` 
 
-Otherwise, download the Mambaforge installer for Windows x86_64. Double-click on the .exe file in File Explorer and follow the Installation Wizard until Mambaforge is completely set up.  
+Otherwise, download the [Mambaforge installer](https://github.com/conda-forge/miniforge) for Windows x86_64. Double-click on the .exe file in File Explorer and follow the Installation Wizard until Mambaforge is completely set up.  
 
 For a **non-interactive install**, execute the following command on the Command Prompt:  
 
@@ -26,7 +26,7 @@ For a **non-interactive install**, execute the following command on the Command 
 
 _Be sure to change the directory of your Command Prompt to the same location as where the Installer application is._  
 
-Running this command will create a shell script for Mambaforge:  
+Running this command in PowerShell will create a shell script for Mambaforge:  
 
 `wget -O Mambaforge.sh  "https://github.com/conda-forge/miniforge/releases/latest/download/Mambaforge-$(uname)-$(uname -m).sh"
 `
