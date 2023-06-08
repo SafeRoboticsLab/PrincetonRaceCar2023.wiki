@@ -8,7 +8,19 @@ What’s Conda? It’s a Python environment similar to Anaconda but more barebon
 
 We’ll be using this [Github by RoboStack](https://github.com/RoboStack/ros-noetic) and this [installation guide.](https://robostack.github.io/GettingStarted.html#installation-mamba)  
 
-These instructions set up the ROS for both Windows and Mac, and will eventually diverge into their respective operating systems:
+## Windows OS
+
+### ROBOSTACK ROS-Noetic on Windows 11
+
+### Installing Conda
+
+### Installing Mamba
+
+### Installing ROS
+
+## MacOS
+
+### ROBOSTACK ROS-Noetic on Mac Intel/M1/M2
 
 ### Install Mamba/MambaForge
 
@@ -28,7 +40,6 @@ Follow the instruction commands in your terminal. Repeatedly press enter in orde
 
 Note: Even if you have conda already installed, it’s common to face issues with M1/M2 computers. In this case, we suggest you use the MambaForge installer as written above.
 
-
 Great! Now after using either approach, you should be able to use mamba commands. To test this, run `mamba info`.
 
 If you have a command not found error, try running this command:
@@ -37,25 +48,7 @@ If you have a command not found error, try running this command:
 
 If you have any other errors, try troubleshooting using this link: `https://robostack.github.io/FAQ.html`
 
-## Windows OS
-
-### ROBOSTACK ROS-Noetic on Windows 11
-
-### Installing Conda
-
-### Installing Mamba
-
-### Installing ROS
-
-## MacOS
-
-### ROBOSTACK ROS-Noetic on Mac Intel/M1/M2
-
-
-
-
 ### Create a Virtual Environment
-
 
 Now that Mamba is installed, navigate to the appropriate directory (the fork of this project). Do not install Robostack in your main folder. 
 
