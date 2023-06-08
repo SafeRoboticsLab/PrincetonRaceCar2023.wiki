@@ -16,8 +16,9 @@ We’ll be using this [Github by RoboStack](https://github.com/RoboStack/ros-noe
 
 If you already have Conda installed on your base environment, run the following command on Terminal to install Mamba:  
 
-`conda install mamba -c conda-forge`
+`conda install mamba -c conda-forge` 
 
+Otherwise, download the Mambaforge installer for Windows x86_64. Double-click on the .exe file in File Explorer and follow the Installation Wizard until Mambaforge is completely set up. 
 
 ### Installing ROS
 
