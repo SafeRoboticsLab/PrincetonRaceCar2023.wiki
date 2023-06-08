@@ -8,7 +8,7 @@ What’s Conda? It’s a Python environment similar to Anaconda but more barebon
 
 We’ll be using this [Github by RoboStack](https://github.com/RoboStack/ros-noetic) and this [installation guide.](https://robostack.github.io/GettingStarted.html#installation-mamba)  
 
-These instructions set up the ROS for both Windows and Mac, and will eventually diverge into their respective operating systems.
+These instructions set up the ROS for both Windows and Mac, and will eventually diverge into their respective operating systems:
 
 ### Install Mamba/MambaForge
 
