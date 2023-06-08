@@ -24,7 +24,7 @@ For a **non-interactive install**, execute the following command on the Command 
 
 `start /wait "" Mambaforge-Windows-x86_64.exe /InstallationType=JustMe /RegisterPython=0 /S /D=%UserProfile%\Mambaforge`  
 
-* Be sure to change the directory of your Command Prompt to the same location as where the Installer application is.
+_Be sure to change the directory of your Command Prompt to the same location as where the Installer application is._
 
 ### Installing ROS
 
