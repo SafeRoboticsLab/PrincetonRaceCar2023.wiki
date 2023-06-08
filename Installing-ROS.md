@@ -24,7 +24,12 @@ For a **non-interactive install**, execute the following command on the Command 
 
 `start /wait "" Mambaforge-Windows-x86_64.exe /InstallationType=JustMe /RegisterPython=0 /S /D=%UserProfile%\Mambaforge`  
 
-_Be sure to change the directory of your Command Prompt to the same location as where the Installer application is._
+_Be sure to change the directory of your Command Prompt to the same location as where the Installer application is._  
+
+Running this command will create a shell script for Mambaforge:  
+
+`wget -O Mambaforge.sh  "https://github.com/conda-forge/miniforge/releases/latest/download/Mambaforge-$(uname)-$(uname -m).sh"
+`
 
 ### Installing ROS
 
