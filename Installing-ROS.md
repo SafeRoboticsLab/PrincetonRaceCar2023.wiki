@@ -12,9 +12,12 @@ We’ll be using this [Github by RoboStack](https://github.com/RoboStack/ros-noe
 
 ### ROBOSTACK ROS-Noetic on Windows 11
 
-### Installing Conda
-
 ### Installing Mamba
+
+If you already have Conda installed on your base environment, run the following command on Terminal to install Mamba:  
+
+`conda install mamba -c conda-forge`
+
 
 ### Installing ROS
 
