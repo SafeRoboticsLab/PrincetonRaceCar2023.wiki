@@ -6,11 +6,11 @@ Even though most computation can be handled on the board our robots, it's still 
 
 What’s Conda? It’s a Python environment similar to Anaconda but more barebones. It provides fast access to Python/Conda commands without a ton of extra packages pre-installed.
 
-We’ll be using this [Github by RoboStack](https://github.com/RoboStack/ros-noetic) and this [installation guide.](https://robostack.github.io/GettingStarted.html#installation-mamba)
+We’ll be using this [Github by RoboStack](https://github.com/RoboStack/ros-noetic) and this [installation guide.](https://robostack.github.io/GettingStarted.html#installation-mamba)  
 
+These instructions set up the ROS for both Windows and Mac, and will eventually diverge into their respective operating systems.
 
-
-## Windows OS  
+## Windows OS
 
 ### ROBOSTACK ROS-Noetic on Windows 11  
 
