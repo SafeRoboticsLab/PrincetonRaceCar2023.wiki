@@ -6,29 +6,19 @@ Even though most computation can be handled on the board our robots, it's still 
 
 What’s Conda? It’s a Python environment similar to Anaconda but more barebones. It provides fast access to Python/Conda commands without a ton of extra packages pre-installed.
 
-We’ll be using this [Github by RoboStack](https://github.com/RoboStack/ros-noetic) and this [installation guide.](https://robostack.github.io/GettingStarted.html#installation-mamba)  
+We’ll be using this [Github by RoboStack](https://github.com/RoboStack/ros-noetic) and this [installation guide.](https://robostack.github.io/GettingStarted.html#installation-mamba.  
 
-## Windows OS
+This process involves two steps: configuring Mamba and installing Robostack-noetic. Mamba is the C++ equivalent of Conda (Python), being quicker to execute and more efficient. Mamba should be set up in your base environment. If you already have Conda installed on your base environment, run the following on the command line to install Mamba:  
 
-### ROBOSTACK ROS-Noetic on Windows 11
+`conda install mamba -c conda-forge`  
 
-### Installing Mamba
+Otherwise, Mamba can be obtained differently depending on your computer's OS:
 
-If you already have Conda installed on your base environment, run the following command on the Command Prompt to install Mamba:  
+### Windows OS: Installing Miniforge3
 
-`conda install mamba -c conda-forge` 
+The approach for Windows OS is to use Miniforge to install Conda, and then use the Conda command given above to acquire Mamba. This multi-step process may seem inefficient, but is a much safer option with less complications compared to installing Mambaforge (and the other methods mentioned on Conda-Forge's GitHub page).
 
-Otherwise, download the [Mambaforge installer](https://github.com/conda-forge/miniforge) for Windows x86_64. Double-click on the .exe file in File Explorer and follow the Installation Wizard until Mambaforge is completely set up. In the meantime, open up Command Prompt with Administrator permissions/rights.  
-
-Alternatively, for a **non-interactive install**, execute the following command on the Command Prompt:  
-
-`start /wait "" Mambaforge-Windows-x86_64.exe /InstallationType=JustMe /RegisterPython=0 /S /D=%UserProfile%\Mambaforge`  
-
-However, manual installation through the Installation Wizard is the most foolproof.  
-
-_Be sure to change the directory of your Command Prompt to the same location as where the Installer application is._  
-
-_The GitHub for Conda-Forge will describe a third method of installing Mambaforge involving the use of shell scripts. Ignore this as the GitHub does not have a .sh file available for download, meaning there are no shell scripts to bash on terminal._
+Download the [Miniforge3 installer](https://github.com/conda-forge/miniforge) for Windows x86_64. Double-click on the .exe file in File Explorer and follow the Installation extenstion until Miniforge3 is completely set up. _Microsoft Defender SmartScreen may prevent the program from running, be sure to click "Run anyway"._
 
 ### Installing ROS
 
@@ -37,8 +27,6 @@ _The GitHub for Conda-Forge will describe a third method of installing Mambaforg
 ### ROBOSTACK ROS-Noetic on Mac Intel/M1/M2
 
 ### Install Mamba/MambaForge
-
-The first step is to download Mamba or an equivalent (MambaForge or MiniMamba). Mamba is the C++ equivalent of Conda (Python). This should be done in your base environment.
 
 **If you already have Conda downloaded, skip to the appropriate section. Otherwise, download Conda-Forge instead.**
 
