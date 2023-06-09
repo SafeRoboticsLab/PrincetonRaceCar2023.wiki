@@ -32,7 +32,7 @@ Running this command in PowerShell will create a shell script for Mambaforge:
 
 If the command does not work for whatever reason, consider using alternative commands such as _curl_ and _Invoke-WebRequest_.  
 
-Execute the shell script on PowerShell: `bash Mambaforge3.sh -b -p "${HOME}/conda"`
+Execute the shell script on PowerShell: `bash Mambaforge.sh -b -p "${HOME}/conda"`
 
 ### Installing ROS
 
