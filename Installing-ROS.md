@@ -24,6 +24,8 @@ Alternatively, for a **non-interactive install**, execute the following command 
 
 `start /wait "" Mambaforge-Windows-x86_64.exe /InstallationType=JustMe /RegisterPython=0 /S /D=%UserProfile%\Mambaforge`  
 
+However, manual installation through the Installation Wizard is the most foolproof.  
+
 _Be sure to change the directory of your Command Prompt to the same location as where the Installer application is._  
 
 _The GitHub for Conda-Forge will describe a third method of installing Mambaforge involving the use of shell scripts. Ignore this as the GitHub does not have a .sh file available for download, meaning there are no shell scripts to bash on terminal._
