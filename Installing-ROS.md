@@ -2,11 +2,11 @@
 
 The Robot Operating System (ROS) is one of the most popular frameworks to program robots. 
 
-Even though most computation can be handled on the board our robots, it's still very useful to set up ROS on your computer for development, testing, and visualization. ROS used to only be available for Linux (at least painlessly), specifically, on Ubuntu. However, thanks to recent developments on [RoboStack](https://robostack.github.io/) it can now run on Windows and Mac too. RoboStack builds an ROS environment on Conda; Other methods including using a VM like Parallel or Docker.
+Even though most computation can be handled on the board of our robots, it's still very useful to set up ROS on your computer for development, testing, and visualization. ROS used to only be available for Linux (at least painlessly), specifically, on Ubuntu. However, thanks to recent developments on [RoboStack](https://robostack.github.io/) it can now run on Windows and Mac too. RoboStack builds a ROS environment on Conda; Other methods include using a VM like Parallel or Docker.
 
 What’s Conda? It’s a Python environment similar to Anaconda but more barebones. It provides fast access to Python/Conda commands without a ton of extra packages pre-installed.
 
-We’ll be using this [Github by RoboStack](https://github.com/RoboStack/ros-noetic) and this [installation guide.](https://robostack.github.io/GettingStarted.html#installation-mamba.  
+We’ll be using this [Github by RoboStack](https://github.com/RoboStack/ros-noetic) and this [installation guide.](https://robostack.github.io/GettingStarted.html#installation-mamba).  
 
 This process involves two steps: configuring Mamba and installing Robostack-noetic. Mamba is the C++ equivalent of Conda (Python), being quicker to execute and more efficient. Mamba should be set up in your base environment. If you already have Conda installed on your base environment, run the following on the command line to install Mamba:  
 
@@ -74,7 +74,7 @@ Now that your environment is set up, install ros-noetic into the environment (RO
 
 `mamba install ros-noetic-desktop`
 
-Then, deactivate the environment using `mamba deactivate` so that it installs, before reactivating it using `mamba activate ros_env`
+Then, deactivate the environment using `mamba deactivate` so that it installs before reactivating it using `mamba activate ros_env`
 
 Finally, install additional compilers/packages:
 
