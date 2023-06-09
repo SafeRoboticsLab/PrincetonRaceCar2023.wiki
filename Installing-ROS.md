@@ -26,13 +26,7 @@ Alternatively, for a **non-interactive install**, execute the following command 
 
 _Be sure to change the directory of your Command Prompt to the same location as where the Installer application is._  
 
-Also alternatively, running this command will create a shell script for Mambaforge:  
-
-`wget -O Mambaforge.sh  "https://github.com/conda-forge/miniforge/releases/latest/download/Mambaforge-Windows-x86_64.exe""`  
-
-If the command does not work for whatever reason, consider using alternative commands such as _curl_ and _Invoke-WebRequest_.  
-
-Execute the shell script on PowerShell: `bash Mambaforge.sh -b -p "${HOME}/conda"`
+_The GitHub for Conda-Forge will describe a third method of installing Mambaforge involving the use of shell scripts. Ignore this as the GitHub does not have a .sh file available for download, meaning there are no shell scripts to bash on terminal._
 
 ### Installing ROS
 
