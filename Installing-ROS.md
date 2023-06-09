@@ -20,7 +20,7 @@ The approach for Windows OS is to use Miniforge to install Conda, and then use t
 
 Download the [Miniforge3 installer](https://github.com/conda-forge/miniforge) for Windows x86_64. Double-click on the .exe file in File Explorer and follow the Installation extension until Miniforge3 is completely set up. _Microsoft Defender SmartScreen may prevent the program from running, be sure to click "Run anyway"._  
 
-Search for "Miniforge Prompt" in the Start menu, and open it. As previously mentioned, Miniforge3 installed the Conda package onto your base environment (this can be confirmed by typing `conda info` into the terminal, which should return a list of data pertaining to the installation). From here, we use the command `conda install mamba -c conda-forge` to install Mamba. The Prompt will 
+Search for "Miniforge Prompt" in the Start menu, and open it. As previously mentioned, Miniforge3 installed the Conda package onto your base environment (this can be confirmed by typing `conda info` into the terminal, which should return a list of data pertaining to the installation). From here, we use the command `conda install mamba -c conda-forge` to install Mamba. The Prompt will download and extract a large collection of Conda packages. Respond with "y" when the Prompt asks if it should proceed.
 
 ### Installing ROS
 
