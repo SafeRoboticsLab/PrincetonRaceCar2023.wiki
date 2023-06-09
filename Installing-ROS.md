@@ -8,7 +8,11 @@ What’s Conda? It’s a Python environment similar to Anaconda but more barebon
 
 We’ll be using this [Github by RoboStack](https://github.com/RoboStack/ros-noetic) and this [installation guide.](https://robostack.github.io/GettingStarted.html#installation-mamba).  
 
-This process involves two steps: configuring Mamba and installing Robostack-noetic. Mamba is the C++ equivalent of Conda (Python), being quicker to execute and more efficient. Mamba should be set up in your base environment. If you already have Conda installed on your base environment, run the following on the command line to install Mamba:  
+This process involves two steps: configuring Mamba and installing Robostack-noetic. Mamba is the C++ equivalent of Conda (Python), being quicker to execute and more efficient. Mamba should be set up in your base environment.
+
+## Installing Mamba
+
+If you already have Conda installed on your base environment, run the following on the command line to install Mamba:  
 
 `conda install mamba -c conda-forge`  
 
@@ -42,9 +46,9 @@ If you have a command not found error, try running this command:
 
 If you have any other errors, try troubleshooting using this link: `https://robostack.github.io/FAQ.html`
 
-### Installing ROS
+## Create a Virtual Environment
 
-### Create a Virtual Environment
+**NOTE:** The rest of the directions are identical regardless of which OS your computer runs. Be sure to run these commands in the appropriate terminal applications (specifically, continue to use the Miniforge Prompt for Windows).
 
 Now that Mamba is installed, navigate to the appropriate directory (the fork of this project). Do not install Robostack in your main folder. 
 
@@ -68,7 +72,7 @@ To properly set up the environment, run the following commands:
 
 `conda config --env --remove channels defaults`
 
-### Install ROS
+## Install ROS
 
 Now that your environment is set up, install ros-noetic into the environment (ROS1)
 
