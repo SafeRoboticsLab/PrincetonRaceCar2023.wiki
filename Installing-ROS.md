@@ -22,15 +22,7 @@ Download the [Miniforge3 installer](https://github.com/conda-forge/miniforge) fo
 
 Search for "Miniforge Prompt" in the Start menu, and open it. As previously mentioned, Miniforge3 installed the Conda package onto your base environment (this can be confirmed by typing `conda info` into the terminal, which should return a list of data pertaining to the installation). From here, we use the command `conda install mamba -c conda-forge` to install Mamba. The Prompt will download and extract a large collection of Conda packages. Respond with "y" when the Prompt asks if it should proceed.
 
-### Installing ROS
-
-## MacOS
-
-### ROBOSTACK ROS-Noetic on Mac Intel/M1/M2
-
-### Install Mamba/MambaForge
-
-**If you already have Conda downloaded, skip to the appropriate section. Otherwise, download Conda-Forge instead.**
+### MacOS: Mac Intel/M1/M2
 
 Navigate to the _conda-forge_ website, a community project with a more barebones structure: [Conda Forge](https://github.com/conda-forge/miniforge)
 
@@ -38,11 +30,9 @@ Once here, follow the installation instructions at the bottom, using either the 
 
 Follow the instruction commands in your terminal. Repeatedly press enter in order to read through the license, before accepting it. It should install the correct form of mambaforge for your specific operating system.
 
-**If you already have Conda, then you can download Mamba using the command:**
+Note: Even if you have Conda already installed, it’s common to face issues with M1/M2 computers. In this case, we suggest you use the MambaForge installer as written above.
 
-`conda install mamba -c conda-forge`
-
-Note: Even if you have conda already installed, it’s common to face issues with M1/M2 computers. In this case, we suggest you use the MambaForge installer as written above.
+***
 
 Great! Now after using either approach, you should be able to use mamba commands. To test this, run `mamba info`.
 
@@ -51,6 +41,8 @@ If you have a command not found error, try running this command:
 `export PATH=~/mambaforge/bin:$PATH`
 
 If you have any other errors, try troubleshooting using this link: `https://robostack.github.io/FAQ.html`
+
+### Installing ROS
 
 ### Create a Virtual Environment
 
