@@ -85,7 +85,7 @@ Finally, install additional compilers/packages:
 `mamba install compilers cmake pkg-config make ninja colcon-common-extensions`
 
 
-And you're done! Ensure your ROS is set up correctly with the following commands:
+And you're done! Ensure your ROS is set up correctly with the following commands (perform on separate terminals):
 
 `mamba activate ros_env`
 
