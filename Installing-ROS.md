@@ -26,6 +26,10 @@ Download the [Miniforge3 installer](https://github.com/conda-forge/miniforge) fo
 
 Search for "Miniforge Prompt" in the Start menu, and open it. As previously mentioned, Miniforge3 installed the Conda package onto your base environment (this can be confirmed by typing `conda info` into the terminal, which should return a list of data pertaining to the installation). From here, we use the command `conda install mamba -c conda-forge` to install Mamba. The Prompt will download and extract a large collection of Conda packages. Respond with "y" when the Prompt asks if it should proceed.
 
+### Windows Alternative: Windows Subsystem for Linux (WSL)
+
+Mambaforge **should** be able to operate ROS properly. However, if you experience any complications (or you desire a platform that is more supportive of the command line) you can set up a Linux environment on your Windows computer by installing WSL. A lot of robotics research is currently conducted on Linux systems, and there are some commands/processes that do not translate cleanly when using Window's Command Prompt. Therefore, using WSL will reduce minor hiccups when using ROS.
+
 ### MacOS: Mac Intel/M1/M2
 
 Navigate to the _conda-forge_ website, a community project with a more barebones structure: [Conda Forge](https://github.com/conda-forge/miniforge)
