@@ -1,3 +1,7 @@
+# TODO:
+1. Separate Pages 
+2. Add a tutorial for the Windows X11
+
 # How to install ROS onto your computer.  
 
 The Robot Operating System (ROS) is one of the most popular frameworks to program robots. 
