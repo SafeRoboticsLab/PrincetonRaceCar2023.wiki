@@ -1,8 +1,8 @@
-If you have never worked with Github/Git before, here are some helpful guides to get you comfortable with a variety of commands:
+## Using Git/Github
 
+If you have never worked with Github/Git before, [use this helpful guide to get comfortable with a variety of commands](https://docs.github.com/en/get-started/quickstart/git-and-github-learning-resources)
 
-
-
+## SSH Clone
 
 To get started with the Princeton RaceCar Package, click the green button on the upper right corner of the home page to "fork" the repository. The purpose of a fork is to make an identical copy of our package within your own private repository to save changes without affecting this repository. 
 
@@ -11,6 +11,8 @@ Once you create a package, you should save a local copy of your new repository o
 `git clone [your ssh key here]`
 
 With that, you should be able to see the Princeton RaceCar package on your own device!
+
+## Finish Setup
 
 To fully set up, also run the submodule command. This will install a few additional packages so that you don't face any errors later on. 
 
