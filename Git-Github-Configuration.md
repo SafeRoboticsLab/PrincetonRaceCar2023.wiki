@@ -13,7 +13,7 @@ Once you create a package, you should save a local copy of your new repository o
 With that, you should be able to see the Princeton RaceCar package on your own device!  
 
 ## Finish Setup
-_This step is only necessary if you forgot to include the parameter `--recurse-submodules`_.  
+_This step is only necessary if you forgot to include the parameter `--recurse-submodules`_ while cloning your fork.  
 
 To fully set up, also run the submodule command. This will install a few additional packages so that you don't face any errors later on. 
 `./update_submodule.sh`. The package is now fully set up! Next, learn to install ROS to start running a robot!
