@@ -112,3 +112,7 @@ and
 `mamba activate ros_env`
 
 `rviz`
+
+## Visuals Setup (WSL)
+
+If you are using Ubuntu via WSL on a Windows computer, there is an extra step that you will need to take to ensure that you can run graphic applications (especially `rviz`).
