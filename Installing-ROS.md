@@ -36,7 +36,7 @@ Mambaforge **should** be able to operate ROS properly. However, if you experienc
 
 Setting up WSL only takes two steps. First, enable _Windows Subsystem for Linux_ by searching "Turn Windows features on or off" on the Start Menu. Next, download **Ubuntu 20.04 LTS** from the Microsoft Store. When you launch the Ubuntu Terminal for the first time, you will be directed to create a UNIX username and password. Then, run `sudo apt update` and `sudo apt upgrade` to load and install any updates to the various packages the Linux environment utilizes.  
 
-The following commands are taken from the [Miniforge3 installer](https://github.com/conda-forge/miniforge). Execute them in the Ubuntu Terminal:
+The following commands are taken from the [Mambaforge installer](https://github.com/conda-forge/miniforge). Execute them in the Ubuntu Terminal:
 * `curl -L -O "https://github.com/conda-forge/miniforge/releases/latest/download/Mambaforge-$(uname)-$(uname -m).sh"`
 * `bash Mambaforge-$(uname)-$(uname -m).sh`
 
