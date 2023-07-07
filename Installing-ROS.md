@@ -34,6 +34,8 @@ Search for "Miniforge Prompt" in the Start menu, and open it. As previously ment
 
 Mambaforge **should** be able to operate ROS properly. However, if you experience any complications (or you desire a platform that is more supportive of the command line) you can set up a Linux environment on your Windows computer by installing WSL. A lot of robotics research is currently conducted on Linux systems, and there are some commands/processes that do not translate cleanly when using Window's Command Prompt. Therefore, using WSL will reduce minor hiccups when using ROS.  
 
+Setting up WSL only takes two steps. First, enable _Windows Subsystem for Linux_ by searching "Turn Windows features on or off" on the Start Menu. Next, download **Ubuntu 20.04 LTS** from the Microsoft Store. When you launch the Ubuntu Terminal for the first time, you will be directed to create a UNIX username and password. Then, run `sudo apt update` and `sudo apt upgrade` to load and install any updates to the various packages the Linux environment utilizes.
+
 **FINISH INSTALLATION INSTRUCTIONS FOR UBUNTU**
 
 ### MacOS: Mac Intel/M1/M2
