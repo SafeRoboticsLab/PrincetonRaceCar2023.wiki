@@ -40,7 +40,7 @@ The following commands are taken from the [Miniforge3 installer](https://github.
 * `curl -L -O "https://github.com/conda-forge/miniforge/releases/latest/download/Mambaforge-$(uname)-$(uname -m).sh"`
 * `bash Mambaforge-$(uname)-$(uname -m).sh`
 
-After bashing the Mambaforge installer, you will want to follow the instructions displayed on the terminal. To verify the proper installation of Mamba, run `mamba info`.
+After bashing the Mambaforge installer, you will want to follow the instructions displayed on the terminal, until the installation completes.
 
 ### MacOS: Mac Intel/M1/M2
 
