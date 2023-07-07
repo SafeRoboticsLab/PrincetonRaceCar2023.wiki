@@ -42,8 +42,6 @@ The following commands are taken from the [Miniforge3 installer](https://github.
 
 After bashing the Mambaforge installer, you will want to follow the instructions displayed on the terminal. To verify the proper installation of Mamba, run `mamba info`.
 
-**FINISH INSTALLATION INSTRUCTIONS FOR UBUNTU**
-
 ### MacOS: Mac Intel/M1/M2
 
 Navigate to the _conda-forge_ website, a community project with a more barebones structure: [Conda Forge](https://github.com/conda-forge/miniforge)
