@@ -117,3 +117,7 @@ and
 
 If you are using Ubuntu via WSL on a Windows computer, you will need to set up X11 Forwarding. This is a tool which runs graphic applications (especially `rviz`) on a remote server. The first step is to edit the SSH configuration file. On the terminal, run `nano /etc/ssh/ssh_config` to open Ubuntu's in-terminal text editor. Set the parameters `ForwardX11` and `ForwardX11Trusted` to "yes". Next, download the [Xming X Server](https://sourceforge.net/projects/xming/); any program that has a visual interface will be represented on the X Server. You will also need to download [Putty](https://www.putty.org/), an application that creates SSH clients to connect your computer to the X Server.  
 
+Open the app "XLaunch" to configure an X Server. You want to select the following settings:
+* Multiple Windows
+* Start no client
+* Disable access control
