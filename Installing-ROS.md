@@ -115,9 +115,13 @@ and
 
 ## Visuals Setup (WSL)
 
-If you are using Ubuntu via WSL on a Windows computer, you will need to set up X11 Forwarding. This is a tool which runs graphic applications (especially `rviz`) on a remote server. The first step is to edit the SSH configuration file. On the terminal, run `nano /etc/ssh/ssh_config` to open Ubuntu's in-terminal text editor. Set the parameters `ForwardX11` and `ForwardX11Trusted` to "yes". Next, download the [Xming X Server](https://sourceforge.net/projects/xming/); any program that has a visual interface will be represented on the X Server. You will also need to download [Putty](https://www.putty.org/), an application that creates SSH clients to connect your computer to the X Server.  
+If you are using Ubuntu via WSL on a Windows computer, you will need to set up X11 Forwarding. This is a tool which runs graphic applications (especially `rviz`) on a remote server. The first step is to edit the SSH configuration file. On the terminal, run `nano /etc/ssh/ssh_config` to open Ubuntu's in-terminal text editor. Set the parameters `ForwardX11` and `ForwardX11Trusted` to "yes". Next, download the [Xming X Server](https://sourceforge.net/projects/xming/); any program that has a visual interface will be represented on the X Server. You will also need to download [PuTTY](https://www.putty.org/), an application that creates SSH clients to connect your computer to the X Server.  
 
 Open the app "XLaunch" to configure an X Server. You want to select the following settings:
 * Multiple Windows
 * Start no client
 * Disable access control
+
+After launching the X Server, you should see an X-shaped icon on your device's taskbar. Hovering over the icon will display the number of "clients" (i.e., graphic applications) that are running on the server. The final step is to configure PuTTY, which connects your computer to the X Server; any visual programs (such as `rviz` will be sent to the X Server and displayed). When opening PuTTY, provide your computer's hostname (which can be found by typing `hostname` on the command line interface). Select "SSH" as the connection type, and then enable X11 forwarding (found under the "X11" category nested under SSH (SSH --> Auth --> X11)).  
+
+When you complete the configuration for PuTTY, it may show an unsuccessful connection. However, you can check if the X Server works by running a visual application such as `xcalc` or `xclock`. You're now ready to run visual simulations for your robot!
