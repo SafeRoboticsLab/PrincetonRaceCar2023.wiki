@@ -1,6 +1,5 @@
 # TODO:
-1. Separate Pages 
-2. Add a tutorial for the Windows X11
+* Separate Pages
 
 # How to install ROS onto your computer.  
 
@@ -115,7 +114,7 @@ and
 
 ## Visuals Setup (WSL)
 
-If you are using Ubuntu via WSL on a Windows computer, you will need to set up X11 Forwarding. This is a tool which runs graphic applications (especially `rviz`) on a remote server. The first step is to edit the SSH configuration file. On the terminal, run `nano /etc/ssh/ssh_config` to open Ubuntu's in-terminal text editor. Set the parameters `ForwardX11` and `ForwardX11Trusted` to "yes". Next, download the [Xming X Server](https://sourceforge.net/projects/xming/); any program that has a visual interface will be represented on the X Server. You will also need to download [PuTTY](https://www.putty.org/), an application that creates SSH clients to connect your computer to the X Server.  
+While running `rviz` or similar programs, you may come across an error mentioning "Qt platform plugin"; this is especially likely if you are using Ubuntu via WSL on a Windows computer, in which case you will need to set up X11 Forwarding. This is a tool that runs graphic applications on a remote server. The first step is to edit the SSH configuration file. On the terminal, run `nano /etc/ssh/ssh_config` to open Ubuntu's in-terminal text editor. Set the parameters `ForwardX11` and `ForwardX11Trusted` to "yes". Next, download the [Xming X Server](https://sourceforge.net/projects/xming/); any program that has a visual interface will be represented on the X Server. You will also need to download [PuTTY](https://www.putty.org/), an application that creates SSH clients to connect your computer to the X Server.  
 
 Open the app "XLaunch" to configure an X Server. You want to select the following settings:
 * Multiple Windows
@@ -125,3 +124,9 @@ Open the app "XLaunch" to configure an X Server. You want to select the followin
 After launching the X Server, you should see an X-shaped icon on your device's taskbar. Hovering over the icon will display the number of "clients" (i.e., graphic applications) that are running on the server. The final step is to configure PuTTY, which connects your computer to the X Server; any visual programs (such as `rviz` will be sent to the X Server and displayed). When opening PuTTY, provide your computer's hostname (which can be found by typing `hostname` on the command line interface). Select "SSH" as the connection type, and then enable X11 forwarding (found under the "X11" category nested under SSH (SSH --> Auth --> X11)).  
 
 When you complete the configuration for PuTTY, it may show an unsuccessful connection. However, you can check if the X Server works by running a visual application such as `xcalc` or `xclock`. You're now ready to run visual simulations for your robot!
+
+### rviz Issues
+
+Even after setting up the X Server, `rviz` may fail to open. If you are experiencing a **segmentation fault** error, then you will need to:
+* Edit your ".profile" file, which can be done by using the command `nano ~/.profile` on Terminal
+* At the very end of the file, you'll want to add the following lines: `export LIBGL_ALWAYS_INDIRECT=0`, and `export LIBGL_ALWAYS_SOFTWARE=1`. `Ctrl + O` and `Ctrl + X` to save and exit.
